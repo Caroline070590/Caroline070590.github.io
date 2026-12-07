@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caroline Lourenço Alves · Computational Neuroscience · University of Geneva</title>
+<meta name="description" content="Caroline Lourenço Alves, PhD: research and teaching fellow in computational neuroscience at the University of Geneva. Machine learning, complex networks and neural dynamics. Publications, code and teaching.">
+<meta name="author" content="Caroline Lourenço Alves">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Caroline Lourenço Alves · Computational Neuroscience">
+<meta property="og:description" content="Machine learning, complex networks and neural dynamics. Publications, code and teaching.">
+<meta property="og:url" content="https://caroline070590.github.io/">
+<meta property="og:image" content="https://caroline070590.github.io/assets/figures/smallworld.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="home" href="#top">Caroline Lourenço Alves</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#code">Code</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#training">Training</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="masthead" id="top">
+  <div class="wrap mast">
+    <img class="photo" src="assets/photo.jpg" alt="Portrait of Caroline Lourenço Alves" width="237" height="237">
+    <div>
+    <h1>Caroline Lourenço Alves, PhD</h1>
+    <p class="position">Research and Teaching Fellow (maître-assistante) in Computational Neuroscience</p>
+    <p class="affil">Camilla Bellone Laboratory, Department of Basic Neurosciences, Faculty of Medicine, University of Geneva</p>
+    <ul class="contact-line">
+      <li><a href="mailto:Caroline.Lourencoalves@unige.ch">Caroline.Lourencoalves@unige.ch</a></li>
+      <li><a href="https://scholar.google.com/citations?user=39bDv1oAAAAJ">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0003-4708-1330">ORCID 0000-0003-4708-1330</a></li>
+      <li><a href="https://github.com/Caroline070590">GitHub</a></li>
+      <li><a href="Caroline_Alves_CV.pdf"><b>CV (PDF)</b></a></li>
+    </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p>I am a computational neuroscientist working at the interface of machine learning, complex network science and neural data analysis. My research asks how the organisation of neural activity, from single cells in culture to whole-brain recordings in patients, can be represented, compared and interpreted in a way that is both quantitative and biologically meaningful.</p>
+      <p>Much of my earlier work developed interpretable machine-learning pipelines for EEG and fMRI functional connectivity in autism, schizophrenia, Alzheimer’s disease, Parkinson’s disease, depression and dystonia, as well as under psychedelics such as ayahuasca and DMT and across emotional states. In parallel, I study how time series are turned into networks (quantile graphs, Gramian angular fields and Markov transition fields) and what these representations reveal about nonlinear dynamics in calcium imaging, microelectrode-array and physiological signals. More recently I use graph representation learning, including multiplex graph neural networks, together with Bayesian modelling to study individual differences in brain activity and physiology.</p>
+      <p>In the Bellone laboratory at the University of Geneva I analyse miniscope calcium imaging, behavioural video and multisite Neuropixels recordings (spikes and local field potentials) from mice, contribute to tools for tracking and segmenting social behaviour, and continue to study human EEG and fMRI connectivity. I teach in the Master’s course <em>Quantitative Methods in Neuroscience</em> and mentor junior researchers.</p>
+      <p>I trained in physics and computational mathematics at the University of São Paulo, completing my PhD with Prof. Francisco A. Rodrigues, and then worked as a research associate at Aschaffenburg University of Applied Sciences, Germany (2020–2026), on machine learning for neural, clinical and epidemiological data.</p>
+    </div>
+    <aside class="facts" aria-label="Profile">
+      <dl>
+        <dt>Current position</dt>
+        <dd><span class="yr">2026–</span>Research and Teaching Fellow (maître-assistante), University of Geneva</dd>
+        <dt>Previous positions</dt>
+        <dd><span class="yr">2025–2026</span>Research Associate, neuronal imaging and electrophysiology, Aschaffenburg University of Applied Sciences, Germany</dd>
+        <dd><span class="yr">2022–2025</span>Research Associate, EpiLABKI epidemic modelling project, Aschaffenburg University of Applied Sciences</dd>
+        <dd><span class="yr">2022–2024</span>Research Collaborator, FAPESP-funded project with Einstein Hospital, São Paulo</dd>
+        <dd><span class="yr">2020–2022</span>Research Associate, industrial and biological networks (with Linde GmbH), Aschaffenburg University of Applied Sciences</dd>
+        <dt>Education</dt>
+        <dd><span class="yr">2019–2023</span>PhD, Computer Science and Computational Mathematics, University of São Paulo. Thesis: <i>On the application of machine learning and complex networks to neuroscience</i> (advisor: Francisco A. Rodrigues)</dd>
+        <dd><span class="yr">2016–2019</span>MSc, Computer Science and Computational Mathematics, University of São Paulo</dd>
+        <dd><span class="yr">2010–2015</span>Bachelor’s degree, Biomolecular Physics, São Carlos Institute of Physics, University of São Paulo</dd>
+        <dd><span class="yr">2018</span>Complex Systems Summer School, Santa Fe Institute</dd>
+        <dt>Methods</dt>
+        <dd>Machine and deep learning · multiplex graph neural networks · complex networks · hierarchical Bayesian and mixed-effects models · time-series analysis · EEG / fMRI · Neuropixels · calcium imaging · MEA</dd>
+        <dd>Python, R, MATLAB, PyTorch, TensorFlow, PyMC, Git, Linux / SLURM</dd>
+        <dt>Languages</dt>
+        <dd>Portuguese (native) · English (scientific writing) · German (A2)</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+
+    <article class="theme">
+      <h3>Time-series representations and neural dynamics</h3>
+      <div class="theme-text">
+        <p>A recurring question in my work is how the choice of representation shapes what we conclude about a signal. Mapping a time series to a network makes its temporal structure available to graph theory and to deep learning, but different mappings emphasise different properties. I have used this framework to show that small-world organisation depends on the representation chosen, and to classify calcium-imaging dynamics of cortical cultures with convolutional networks, validated on independently prepared cultures.</p>
+      </div>
+      <div class="figs">
+        <figure>
+          <div class="img"><img src="assets/figures/smallworld.jpg" alt="Synthetic time series (Gaussian noise, pink noise and an autoregressive process) next to their quantile-graph, Gramian angular field and Markov transition field matrices." width="1027" height="513" loading="lazy"></div>
+          <figcaption><b>Three representations of the same signal.</b> Synthetic time series and their quantile-graph (QG), Gramian angular field (GAF) and Markov transition field (MTF) matrices. Cropped from Fig. 2 of Alves et al., <a href="https://doi.org/10.1038/s41598-026-70220-2"><i>Sci. Rep.</i> 16, 41510 (2026)</a>, CC BY 4.0.</figcaption>
+        </figure>
+        <figure>
+          <div class="img"><img src="assets/figures/calcium.jpg" alt="A calcium-imaging frame divided into a grid, the mean intensity time series of two grid regions, and the quantile-graph matrices derived from each." width="1224" height="712" loading="lazy"></div>
+          <figcaption><b>From calcium imaging to networks.</b> Grid-partitioned imaging frame, regional fluorescence traces and their quantile-graph matrices. From Fig. 3 of Alves et al., <a href="https://doi.org/10.1038/s41598-026-79559-y"><i>Sci. Rep.</i> 16, 38337 (2026)</a>, CC BY 4.0.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme">
+      <h3>Emotion and brain networks</h3>
+      <div class="theme-text">
+        <p>How does the brain’s network organisation change when people watch videos that evoke different emotions? Using EEG from 123 participants in the FACED dataset, I compared band-specific synchronisation and network topology across nine emotional conditions with three complementary representations (Spearman correlation, Markov transition fields and quantile graphs). Participants and videos were treated as random factors, so that effects had to generalise beyond the particular clips shown, and the analysis was repeated in the independent SEED-VII dataset.</p>
+      </div>
+      <div class="figs single">
+        <figure>
+          <div class="img"><img src="assets/figures/emotions.jpg" alt="Heatmaps of small-world index, transitivity, path length and efficiency for nine emotions under three EEG network representations, the change relative to neutral, bar plots per emotion and a consensus chord diagram." width="1288" height="813" loading="lazy"></div>
+          <figcaption><b>Network topology across nine emotions.</b> Topological summaries per emotion for three EEG network representations, change in small-world index relative to the neutral condition, and a consensus chord diagram. Alves et al., <i>Chaos, Solitons &amp; Fractals</i> (accepted, 2026); figure generated by the <a href="https://github.com/Caroline070590/EEG_emotions_CSF">open analysis code</a>.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme">
+      <h3>Brain networks in neurological and psychiatric conditions</h3>
+      <div class="theme-text">
+        <p>Using public and clinical EEG and fMRI datasets, I have built classification pipelines based on functional connectivity and complex-network measures, and used explainability methods (feature ranking, SHAP values) to trace predictions back to specific regions and connections. This work covers autism spectrum disorder and ADHD, schizophrenia, Alzheimer’s disease, Parkinson’s disease, depression and focal dystonia, developed with clinical collaborators in Brazil and Germany.</p>
+      </div>
+      <div class="figs three">
+        <figure>
+          <div class="img"><img src="assets/figures/autism.jpg" alt="Average fMRI connectivity matrices for autistic and typically developing participants, with the corresponding connections rendered on brain surfaces." width="660" height="924" loading="lazy"></div>
+          <figcaption><b>Autism spectrum disorder (fMRI).</b> From regional time series to connectivity matrices and brain connections for autistic and typically developing groups. From Fig. 3 of Alves et al., <a href="https://doi.org/10.1038/s41598-023-34650-6"><i>Sci. Rep.</i> 13, 8072 (2023)</a>, CC BY 4.0.</figcaption>
+        </figure>
+        <figure>
+          <div class="img"><img src="assets/figures/parkinson.jpg" alt="Two scalp maps of EEG electrodes with the connections most important for classifying Parkinson’s disease progression drawn as coloured lines." width="1224" height="609" loading="lazy"></div>
+          <figcaption><b>Parkinson’s disease (EEG).</b> Connections identified by SHAP analysis of a multilayer perceptron. From Fig. 10 of Alves et al., <a href="https://doi.org/10.1088/2632-072X/adf58a"><i>J. Phys. Complex.</i> 6, 035006 (2025)</a>, CC BY 4.0.</figcaption>
+        </figure>
+        <figure>
+          <div class="img"><img src="assets/figures/schizophrenia.jpg" alt="Top view of a brain surface highlighting motor and parietal regions whose connections best separate people with schizophrenia from controls." width="846" height="814" loading="lazy"></div>
+          <figcaption><b>Schizophrenia (fMRI and EEG).</b> The most discriminative connections on a two-dimensional brain schematic. From Fig. 12 of Alves et al., <a href="https://doi.org/10.1088/1741-2552/acf734"><i>J. Neural Eng.</i> 20, 056025 (2023)</a>, CC BY 4.0.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme">
+      <h3>Psychedelics and altered states</h3>
+      <div class="theme-text">
+        <p>With collaborators in Brazil I have studied EEG recorded under ayahuasca and DMT, asking which features of connectivity and network topology change most reliably, and which electrode pairs drive those differences. Current work resolves these changes in time and by hemisphere.</p>
+      </div>
+      <div class="figs">
+        <figure>
+          <div class="img"><img src="assets/figures/ayahuasca.jpg" alt="Top view of a brain surface with a single connection drawn between a left frontal and a right occipital electrode." width="965" height="924" loading="lazy"></div>
+          <figcaption><b>Ayahuasca.</b> The most important connection identified from EEG connectivity matrices. From Fig. 9 of Alves et al., <a href="https://doi.org/10.1371/journal.pone.0277257"><i>PLOS ONE</i> 17, e0277257 (2022)</a>, CC BY 4.0.</figcaption>
+        </figure>
+        <figure>
+          <div class="img"><img src="assets/figures/dmt.jpg" alt="Top view of a brain surface with the electrode pair FC5–P8 highlighted." width="900" height="864" loading="lazy"></div>
+          <figcaption><b>DMT.</b> Electrode pairs contributing most to classification. From Fig. 5 of Alves et al., <a href="https://doi.org/10.1088/2632-072X/ad1c68"><i>J. Phys. Complex.</i> 5, 015002 (2024)</a>, CC BY 4.0.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme">
+      <h3>Networks beyond the brain</h3>
+      <div class="theme-text">
+        <p>The same tools apply to social and epidemiological systems. I have used multi-output deep learning on agent-based simulations to predict epidemic outcomes from contact-network structure and to compare intervention strategies, and I study the cross-national structure of attitudes that justify intimate-partner violence.</p>
+      </div>
+      <div class="figs single">
+        <figure>
+          <div class="img"><img src="assets/figures/covid.jpg" alt="Workflow diagram: simulated contact networks and interventions feed complex-network measures into a deep-learning model that predicts epidemic observables." width="1224" height="796" loading="lazy"></div>
+          <figcaption><b>Epidemic modelling.</b> Workflow from simulated contact networks to deep-learning prediction of epidemic observables. From Fig. 1 of Alves et al., <a href="https://doi.org/10.1093/biomethods/bpaf039"><i>Biol. Methods Protoc.</i> 10, bpaf039 (2025)</a>, CC BY-NC 4.0.</figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="pubnote">Complete list. An up-to-date record with citations is on <a href="https://scholar.google.com/citations?user=39bDv1oAAAAJ">Google Scholar</a>.</p>
+
+    <h4>Journal articles</h4>
+    <ol class="pubs">
+      <li><span class="pyear">2026</span><div>
+        <span class="ptitle">EEG network organization across affective video conditions: complementary nonlinear representations, topological summaries, and synchronization–topology coupling</span>
+        <span class="pauth"><b>Alves CL</b>, Kalbasi A, Saccaro LF, Andrianarivelo N, Panzeri A, Bellone C</span>
+        <span class="pvenue"><i>Chaos, Solitons &amp; Fractals</i>, accepted</span>
+        <span class="plinks"><a href="https://doi.org/10.2139/ssrn.7532147">Preprint</a><a href="https://github.com/Caroline070590/EEG_emotions_CSF">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2026</span><div>
+        <span class="ptitle">Small-world organization as a representation-dependent signature of nonlinear dynamics in biological time series</span>
+        <span class="pauth"><b>Alves CL</b>, Bellone C, Hoelter J, Thielemann C, Sallum LF, do Rosário RS, Toutain TGLO, Kalbasi A, Campanharo ASLO</span>
+        <span class="pvenue"><i>Scientific Reports</i> 16, 41510</span>
+        <span class="plinks"><a href="https://doi.org/10.1038/s41598-026-70220-2">DOI</a><a href="https://github.com/Caroline070590/Small-world-paper">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2026</span><div>
+        <span class="ptitle">Deep learning classifies calcium imaging dynamics using time-series representations</span>
+        <span class="pauth"><b>Alves CL</b>, Hufgard S, Campanharo ASLO, Sallum LF, Kalbasi A, Mayer M, Däsch H, Rodrigues FA, Thielemann C</span>
+        <span class="pvenue"><i>Scientific Reports</i> 16, 38337</span>
+        <span class="plinks"><a href="https://doi.org/10.1038/s41598-026-79559-y">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2025</span><div>
+        <span class="ptitle">Dynamical patterns of EEG connectivity unveil Parkinson’s disease progression: insights from machine learning analysis</span>
+        <span class="pauth"><b>Alves CL</b>, Sallum LF, Rodrigues FA, Toutain TGLO, Aguiar PMC, Moeckel M</span>
+        <span class="pvenue"><i>Journal of Physics: Complexity</i> 6, 035006</span>
+        <span class="plinks"><a href="https://doi.org/10.1088/2632-072X/adf58a">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2025</span><div>
+        <span class="ptitle">Harnessing multi-output machine learning approach and dynamical observables from network structure to optimize COVID-19 intervention strategies</span>
+        <span class="pauth"><b>Alves CL</b>, Kuhnert K, Rodrigues FA, Moeckel M</span>
+        <span class="pvenue"><i>Biology Methods and Protocols</i> 10, bpaf039</span>
+        <span class="plinks"><a href="https://doi.org/10.1093/biomethods/bpaf039">DOI</a><a href="https://github.com/kathlab/covasim-covid19">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2025</span><div>
+        <span class="ptitle">Machine learning and complex network analysis of drug effects on neuronal microelectrode biosensor data</span>
+        <span class="pauth">Ciba M, Petzold M, <b>Alves CL</b>, Rodrigues FA, Jimbo Y, Thielemann C</span>
+        <span class="pvenue"><i>Scientific Reports</i> 15, 15128</span>
+        <span class="plinks"><a href="https://doi.org/10.1038/s41598-025-99479-7">DOI</a><a href="https://github.com/ManuelCiba/spike-train-ml-bic">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2025</span><div>
+        <span class="ptitle">Revealing patterns in major depressive disorder with machine learning and networks</span>
+        <span class="pauth">Sallum LF, <b>Alves CL</b>, Toutain TGO, Porto JAM, Thielemann C, Rodrigues FA</span>
+        <span class="pvenue"><i>Chaos, Solitons &amp; Fractals</i> 194, 116163</span>
+        <span class="plinks"><a href="https://doi.org/10.1016/j.chaos.2025.116163">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2024</span><div>
+        <span class="ptitle">Multiclass classification of autism spectrum disorder, attention deficit hyperactivity disorder, and typically developed individuals using fMRI functional connectivity analysis</span>
+        <span class="pauth"><b>Alves CL</b>, Martinelli T, Sallum LF, Rodrigues FA, Toutain TGLO, Porto JAM, Thielemann C, Aguiar PMC, Moeckel M</span>
+        <span class="pvenue"><i>PLOS ONE</i> 19, e0305630</span>
+        <span class="plinks"><a href="https://doi.org/10.1371/journal.pone.0305630">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2024</span><div>
+        <span class="ptitle">On the advances in machine learning and complex network measures to an EEG dataset from DMT experiments</span>
+        <span class="pauth"><b>Alves CL</b>, Ciba M, Toutain TGLO, Porto JAM, de Sena EP, Thielemann C, Rodrigues FA</span>
+        <span class="pvenue"><i>Journal of Physics: Complexity</i> 5, 015002</span>
+        <span class="plinks"><a href="https://doi.org/10.1088/2632-072X/ad1c68">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2023</span><div>
+        <span class="ptitle">Diagnosis of autism spectrum disorder based on functional brain networks and machine learning</span>
+        <span class="pauth"><b>Alves CL</b>, Toutain TGLO, de Carvalho Aguiar P, Pineda AM, Roster K, Thielemann C, Porto JAM, Rodrigues FA</span>
+        <span class="pvenue"><i>Scientific Reports</i> 13, 8072</span>
+        <span class="plinks"><a href="https://doi.org/10.1038/s41598-023-34650-6">DOI</a><a href="https://github.com/Caroline070590/Paper-autism">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2023</span><div>
+        <span class="ptitle">Analysis of functional connectivity using machine learning and deep learning in different data modalities from individuals with schizophrenia</span>
+        <span class="pauth"><b>Alves CL</b>, Toutain TGLO, Porto JAM, Aguiar PMC, de Sena EP, Rodrigues FA, Pineda AM, Thielemann C</span>
+        <span class="pvenue"><i>Journal of Neural Engineering</i> 20, 056025</span>
+        <span class="plinks"><a href="https://doi.org/10.1088/1741-2552/acf734">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2023</span><div>
+        <span class="ptitle">Analysis of quantile graphs in EGC data from elderly and young individuals using machine learning and deep learning</span>
+        <span class="pauth">Pineda AM, <b>Alves CL</b>, Möckel M, Toutain TGLO, Porto JAM, Rodrigues FA</span>
+        <span class="pvenue"><i>Journal of Complex Networks</i> 11, cnad030</span>
+        <span class="plinks"><a href="https://doi.org/10.1093/comnet/cnad030">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2022</span><div>
+        <span class="ptitle">Application of machine learning and complex network measures to an EEG dataset from ayahuasca experiments</span>
+        <span class="pauth"><b>Alves CL</b>, Cury RG, Roster K, Pineda AM, Rodrigues FA, Thielemann C, Ciba M</span>
+        <span class="pvenue"><i>PLOS ONE</i> 17, e0277257</span>
+        <span class="plinks"><a href="https://doi.org/10.1371/journal.pone.0277257">DOI</a><a href="https://github.com/Caroline070590/Papaer--ayahuasca">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2022</span><div>
+        <span class="ptitle">Revisiting the involvement of tau in complex neural network remodeling: analysis of the extracellular neuronal activity in organotypic brain slice co-cultures</span>
+        <span class="pauth">Bouillet T, Ciba M, <b>Alves CL</b>, Rodrigues FA, Thielemann C, Colin M, Buée L, Halliez S</span>
+        <span class="pvenue"><i>Journal of Neural Engineering</i> 19, 066026</span>
+        <span class="plinks"><a href="https://doi.org/10.1088/1741-2552/aca261">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2022</span><div>
+        <span class="ptitle">EEG functional connectivity and deep learning for automatic diagnosis of brain disorders: Alzheimer’s disease and schizophrenia</span>
+        <span class="pauth"><b>Alves CL</b>, Pineda AM, Roster K, Thielemann C, Rodrigues FA</span>
+        <span class="pvenue"><i>Journal of Physics: Complexity</i> 3, 025001</span>
+        <span class="plinks"><a href="https://doi.org/10.1088/2632-072X/ac5f8d">DOI</a></span>
+      </div></li>
+    </ol>
+
+    <h4>Under review and preprints</h4>
+    <ol class="pubs">
+      <li><span class="pyear">2026</span><div>
+        <span class="ptitle">LISBET: a machine learning model for the automatic segmentation of social behavior motifs</span>
+        <span class="pauth">Chindemi G, Girard B, Chataing T, <b>Alves CL</b>, Kalbasi A, Maillart T, Schaer M, Bellone C</span>
+        <span class="pvenue">In revision, <i>Nature Neuroscience</i></span>
+        <span class="plinks"><a href="https://github.com/BelloneLab/lisbet">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2026</span><div>
+        <span class="ptitle">Which sex differences in aging replicate? A multisystem screen with independent replication</span>
+        <span class="pauth"><b>Alves CL</b></span>
+        <span class="pvenue">Submitted, <i>npj Aging</i></span>
+      </div></li>
+      <li><span class="pyear">2026</span><div>
+        <span class="ptitle">National context and the predictability of attitudes justifying intimate partner violence</span>
+        <span class="pauth"><b>Alves CL</b></span>
+        <span class="pvenue">Under review, <i>Humanities and Social Sciences Communications</i>. Earlier version on medRxiv.</span>
+        <span class="plinks"><a href="https://doi.org/10.64898/2026.01.25.26344795">Preprint</a><a href="https://github.com/Caroline070590/Harmful-social-norms-ipv-predictability">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2025</span><div>
+        <span class="ptitle">Network rerouting under ayahuasca: temporally and hemisphere-resolved EEG connectomics</span>
+        <span class="pauth"><b>Alves CL</b>, Palhano-Fontes F, Toutain TGLO, Sallum LF, Thielemann C, de Araujo DB</span>
+        <span class="pvenue">Preprint, bioRxiv</span>
+        <span class="plinks"><a href="https://doi.org/10.64898/2025.12.08.693032">Preprint</a></span>
+      </div></li>
+      <li><span class="pyear">2025</span><div>
+        <span class="ptitle">Decoding dystonia: unveiling neural patterns with interpretable EEG-based machine learning</span>
+        <span class="pauth"><b>Alves CL</b>, Paulo AJM, de Faria DD, Sato JR, Borges V, Silva SA, Ferraz HB, Rodrigues FA, Thielemann C, Moeckel M, Aguiar PC</span>
+        <span class="pvenue">Preprint, Research Square</span>
+        <span class="plinks"><a href="https://doi.org/10.21203/rs.3.rs-7483388/v1">Preprint</a><a href="https://github.com/Caroline070590/Dystonia-paper">Code</a></span>
+      </div></li>
+      <li><span class="pyear">2025</span><div>
+        <span class="ptitle">Redefining autism subtypes: a machine learning approach leveraging topological data analysis, network measures and hemispheric lateralization</span>
+        <span class="pauth"><b>Alves CL</b>, Sallum LF, Aguiar PMC, Porto JAM, Rodrigues FA, Toutain TGLO, Moeckel M</span>
+        <span class="pvenue">Preprint, medRxiv</span>
+        <span class="plinks"><a href="https://doi.org/10.1101/2025.04.14.25325816">Preprint</a></span>
+      </div></li>
+    </ol>
+
+    <h4>Conference papers and abstracts</h4>
+    <ol class="pubs">
+      <li><span class="pyear">2023</span><div>
+        <span class="ptitle">Analysis of functional connectivity using machine learning and deep learning in EEG data from patients with focal dystonia</span>
+        <span class="pauth"><b>Alves C</b>, Paulo A, de Faria D, Sato J, Azevedo Silva S, Borges V, et al., Carvalho Aguiar P</span>
+        <span class="pvenue"><i>Movement Disorders</i> 38 (Suppl.), S373–S374 · International Congress of Parkinson’s Disease and Movement Disorders</span>
+      </div></li>
+      <li><span class="pyear">2023</span><div>
+        <span class="ptitle">A multi-output deep learning approach to predicting COVID-19 dynamical observables from network structure</span>
+        <span class="pauth"><b>Alves CL</b>, Kuhnert K, Rodrigues F, Möckel M, Roster KOA</span>
+        <span class="pvenue">9th International Conference on Infectious Disease Dynamics (Epidemics9)</span>
+      </div></li>
+      <li><span class="pyear">2022</span><div>
+        <span class="ptitle">Functional connectivity and convolutional neural networks for automatic classification of EEG data</span>
+        <span class="pauth"><b>Alves C</b>, Wissel L, Capetian P, Thielemann C</span>
+        <span class="pvenue"><i>Clinical Neurophysiology</i> 137, e47</span>
+        <span class="plinks"><a href="https://doi.org/10.1016/j.clinph.2022.01.086">DOI</a></span>
+      </div></li>
+      <li><span class="pyear">2022</span><div>
+        <span class="ptitle">Connectivity matrices for differentiating voluntary stopping states and involuntary freezing states in Parkinson’s disease</span>
+        <span class="pauth">Salgado D, Pineda A, <b>Alves C</b>, Carra R, Rodrigues F, Souza M, Cury R</span>
+        <span class="pvenue"><i>Movement Disorders</i> 37 (Suppl.), S609–S610</span>
+      </div></li>
+      <li><span class="pyear">2021</span><div>
+        <span class="ptitle">Exogenous shocks lead to increased responsiveness and shifts in sentimental resilience in online discussions</span>
+        <span class="pauth">Gunaratne C, Ray SK, <b>Lourenço Alves C</b>, Waldl M</span>
+        <span class="pvenue"><i>Proceedings of the Computational Social Science Society of the Americas</i>, Springer Proceedings in Complexity, 57–71</span>
+        <span class="plinks"><a href="https://doi.org/10.1007/978-3-030-77517-9_5">DOI</a></span>
+      </div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="code">
+  <div class="wrap">
+    <h2>Code and data</h2>
+    <p class="pubnote">Analysis code accompanying my papers is released on GitHub so that results can be reproduced.</p>
+    <table class="code">
+      <thead><tr><th scope="col">Repository</th><th scope="col">Description</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://github.com/Caroline070590/EEG_emotions_CSF">EEG_emotions_CSF</a></td><td>Stimulus-aware EEG network analysis of the FACED dataset with independent replication in SEED-VII (<i>Chaos, Solitons &amp; Fractals</i>, 2026).</td></tr>
+        <tr><td><a href="https://github.com/Caroline070590/Small-world-paper">Small-world-paper</a></td><td>Small-world topology from quantile graphs, Gramian angular fields and Markov transition fields across synthetic and biological signals (<i>Sci. Rep.</i>, 2026).</td></tr>
+        <tr><td><a href="https://github.com/Caroline070590/Harmful-social-norms-ipv-predictability">Harmful-social-norms-ipv-predictability</a></td><td>Reproducibility package for the cross-national analysis of attitudes justifying intimate-partner violence.</td></tr>
+        <tr><td><a href="https://github.com/BelloneLab/lisbet">BelloneLab/lisbet</a></td><td>LISBET, a transformer model for self-supervised segmentation of social behaviour in mice (lab repository; contributor).</td></tr>
+        <tr><td><a href="https://github.com/Caroline070590/Dystonia-paper">Dystonia-paper</a></td><td>Interpretable EEG-based machine learning for focal dystonia.</td></tr>
+        <tr><td><a href="https://github.com/Caroline070590/Paper-autism">Paper-autism</a></td><td>Functional brain networks and machine learning for autism diagnosis (<i>Sci. Rep.</i>, 2023).</td></tr>
+        <tr><td><a href="https://github.com/Caroline070590/Papaer--ayahuasca">Papaer--ayahuasca</a></td><td>Machine learning and complex-network measures on EEG recorded under ayahuasca (<i>PLOS ONE</i>, 2022).</td></tr>
+        <tr><td><a href="https://github.com/Caroline070590/Web-scraping-Pubmed">Web-scraping-Pubmed</a></td><td>Quantitative mapping of PubMed literature (2021–2025) on generative AI, digital twins and federated learning in biomedicine.</td></tr>
+        <tr><td><a href="https://github.com/Caroline070590/QMN_course_2026">QMN_course_2026</a></td><td>Course materials for <em>Quantitative Methods in Neuroscience</em>, University of Geneva.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="teaching">
+  <div class="wrap cols">
+    <div>
+      <h2>Teaching and mentoring</h2>
+      <ul class="plain">
+        <li><b>Quantitative Methods in Neuroscience</b>, Master in Neuroscience, University of Geneva (2026–27). I teach the ANOVA and repeated-measures module and contribute to teaching linear algebra and linear mixed-effects models. <a href="https://github.com/Caroline070590/QMN_course_2026">Course materials</a>.</li>
+        <li><b>Lecture assistant</b>, undergraduate Medical Engineering programme, Aschaffenburg University of Applied Sciences.</li>
+        <li><b>Supervision</b> of Bachelor’s, Master’s and PhD students in EEG/fMRI, microelectrode-array and calcium-imaging analysis, including code development, interpretation and manuscript preparation.</li>
+        <li><b>Peer review</b> for <i>PLOS ONE</i>, <i>Scientific Reports</i> and <i>Chaos, Solitons &amp; Fractals</i>.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Awards and fellowships</h2>
+      <ul class="plain">
+        <li><b>2025</b> · First place, ZONTA Women in STEM Award, District 14.</li>
+        <li><b>2022</b> · Best oral presentation, VII NEUROCOR Symposium, University of Marília, Brazil.</li>
+        <li><b>2016–2023</b> · CAPES master’s (2016–2019) and doctoral (2019–2023) scholarships, Brazil.</li>
+        <li><b>2018</b> · Full scholarship, Santa Fe Institute Complex Systems Summer School, USA.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="training">
+  <div class="wrap">
+    <h2>Courses and training</h2>
+    <h4>Research training</h4>
+    <ul class="plain">
+      <li><b>2018</b> · Complex Systems Summer School, Santa Fe Institute, USA. One month (160 contact hours) on nonlinear dynamics, network science, information theory, agent-based modelling and machine learning, with a collaborative team project published in the <i>Proceedings of the Computational Social Science Society of the Americas</i>.</li>
+    </ul>
+    <h4>Selected conference presentations</h4>
+    <ul class="plain">
+      <li><b>2023</b> · Epidemics9, 9th International Conference on Infectious Disease Dynamics. <i>A multi-output deep learning approach to predicting COVID-19 dynamical observables from network structure.</i></li>
+      <li><b>2023</b> · International Congress of Parkinson’s Disease and Movement Disorders. <i>Analysis of functional connectivity using machine learning and deep learning in EEG data from patients with focal dystonia.</i></li>
+      <li><b>2023</b> · Samuel Belzberg 6th International Dystonia Symposium. <i>Analysis of functional connectivity using machine learning in EEG data from patients with focal dystonia.</i></li>
+      <li><b>2022</b> · VII NEUROCOR Symposium, University of Marília, Brazil. <i>Aleatory brain functional networks in major depressive disease</i> (best oral presentation).</li>
+      <li><b>2021</b> · Kongress für Klinische Neurowissenschaften. <i>Functional connectivity and convolutional neural networks for automatic detection of EEG data.</i></li>
+    </ul>
+    <h4>Professional development courses</h4>
+    <table class="code courses">
+      <thead><tr><th scope="col">Year</th><th scope="col">Course</th><th scope="col">Provider</th><th scope="col" class="num">Hours</th></tr></thead>
+      <tbody>
+        <tr><td>2020</td><td>Deep Learning Specialization</td><td>DeepLearning.AI</td><td class="num">120 h</td></tr>
+        <tr><td>2020</td><td>TensorFlow Developer Professional Certificate</td><td>DeepLearning.AI</td><td class="num">80 h</td></tr>
+        <tr><td>2020</td><td>AI for Medicine Specialization</td><td>DeepLearning.AI</td><td class="num">78 h</td></tr>
+        <tr><td>2020</td><td>Advanced Machine Learning and Signal Processing</td><td>IBM (Coursera)</td><td class="num">27 h</td></tr>
+        <tr><td>2020</td><td>Google Cloud Big Data and Machine Learning Fundamentals</td><td>Google Cloud (Coursera)</td><td class="num">20 h</td></tr>
+        <tr><td>2020</td><td>Managing Machine Learning Projects with Google Cloud</td><td>Google Cloud (Coursera)</td><td class="num">14 h</td></tr>
+        <tr><td>2020</td><td>Introduction to Big Data</td><td>University of California San Diego (Coursera)</td><td class="num">20 h</td></tr>
+        <tr><td>2020</td><td>The Data Scientist’s Toolbox</td><td>Johns Hopkins University (Coursera)</td><td class="num">16 h</td></tr>
+        <tr><td>2020</td><td>The Data Science of Health Informatics</td><td>Johns Hopkins University (Coursera)</td><td class="num">10 h</td></tr>
+        <tr><td>2020</td><td>Genomic Data Science with Galaxy</td><td>Johns Hopkins University (Coursera)</td><td class="num">7 h</td></tr>
+        <tr><td>2020</td><td>HTML, CSS and JavaScript for Web Developers</td><td>Johns Hopkins University (Coursera)</td><td class="num">30 h</td></tr>
+        <tr><td>2020</td><td>Data Science: Wrangling</td><td>HarvardX</td><td class="num">16 h</td></tr>
+        <tr><td>2020</td><td>Build Random Forests in R with Azure ML Studio</td><td>Coursera Project Network</td><td class="num">4 h</td></tr>
+        <tr><td>2020</td><td>Analyze Box Office Data with Plotly and Python</td><td>Coursera Project Network</td><td class="num">4 h</td></tr>
+        <tr><td>2020</td><td>Building an Economic-Financial Database</td><td>Financial Risk Academy</td><td class="num">8 h</td></tr>
+        <tr><td>2020</td><td>Short courses: data visualisation in Python, protein homology modelling, BLAST, PHP, MySQL, HTML, CSS, JavaScript and jQuery</td><td>Udemy</td><td class="num">2 h each</td></tr>
+        <tr><td>2019</td><td>Crime and political corruption analysis using data mining, machine learning and complex networks</td><td>University of São Paulo</td><td class="num">24 h</td></tr>
+        <tr><td>2019</td><td>From Perceptron to Generative Adversarial Networks: the evolution of artificial neural networks</td><td>University of São Paulo</td><td class="num">8 h</td></tr>
+        <tr><td>2019</td><td>Deep Learning</td><td>University of São Paulo</td><td class="num">4 h</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Department of Basic Neurosciences, Faculty of Medicine, University of Geneva, Switzerland<br>
+    <a href="mailto:Caroline.Lourencoalves@unige.ch">Caroline.Lourencoalves@unige.ch</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Caroline Lourenço Alves. Figures are reproduced from the cited open-access articles under their Creative Commons licences.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -59,6 +59,7 @@ p{margin:0 0 1rem}
 
 /* About */
 .about{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:3rem}
+.about > div > p{text-align:justify;hyphens:auto}
 .facts dl{margin:0}
 .facts dt{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:1.1rem}
 .facts dt:first-child{margin-top:0}
